@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Item Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Item Details</h1>
+    <div class="topbar-actions">
+      <a href="dashboard.html" class="btn-secondary">Back to Dashboard</a>
+      <button id="logoutBtn" class="btn-secondary">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="details-card" id="detailsCard">
+      <h2 id="itemName">Loading...</h2>
+      <dl class="details-list">
+        <dt>Name</dt><dd id="fName">-</dd>
+        <dt>Class</dt><dd id="fClass">-</dd>
+        <dt>Roll No</dt><dd id="fRoll">-</dd>
+        <dt>City</dt><dd id="fCity">-</dd>
+      </dl>
+
+      <div class="pdf-section">
+        <h3>ID Proof</h3>
+        <p>
+          <a id="pdfLink" href="#" target="_blank" rel="noopener">Open ID Proof (PDF)</a>
+        </p>
+        <iframe id="pdfFrame" class="pdf-frame" title="ID Proof PDF"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
